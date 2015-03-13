@@ -1,6 +1,3 @@
-# Java To C++ Mapping
-
-
 ## Synopsis
 
 | **Java Type**    | **Hessian Type** | **C++ Type** |
