@@ -1,5 +1,3 @@
-# Getting Started
-
 This tutorial shows by example how to build a distributed application with
 a Java server and C++ client.
 
